@@ -1,12 +1,12 @@
 # Pool report
 
-Built 2026-11-30T14:27:36.070Z — **18221 objects**
+Built 2026-12-01T22:01:15.053Z — **18228 objects**
 
 ### By source
 
 | | count | share |
 |---|---:|---:|
-| met | 7476 | 41.0% |
+| met | 7483 | 41.1% |
 | vam | 3591 | 19.7% |
 | aic | 3111 | 17.1% |
 | cma | 2249 | 12.3% |
@@ -17,13 +17,13 @@ Built 2026-11-30T14:27:36.070Z — **18221 objects**
 
 | | count | share |
 |---|---:|---:|
-| Europe | 7447 | 40.9% |
-| East Asia | 2676 | 14.7% |
-| Iran, Central & South Asia | 2165 | 11.9% |
+| Europe | 7449 | 40.9% |
+| East Asia | 2678 | 14.7% |
+| Iran, Central & South Asia | 2166 | 11.9% |
 | Africa | 1831 | 10.0% |
 | Near East & Mediterranean Asia | 1284 | 7.0% |
 | Latin America & Caribbean | 962 | 5.3% |
-| North America | 887 | 4.9% |
+| North America | 889 | 4.9% |
 | Southeast Asia | 562 | 3.1% |
 | Oceania | 407 | 2.2% |
 
@@ -31,20 +31,20 @@ Built 2026-11-30T14:27:36.070Z — **18221 objects**
 
 | | count | share |
 |---|---:|---:|
-| Western & Central Europe | 3838 | 21.1% |
-| East Asia | 2676 | 14.7% |
+| Western & Central Europe | 3839 | 21.1% |
+| East Asia | 2678 | 14.7% |
 | Mediterranean Europe | 2519 | 13.8% |
 | North Africa & the Nile | 1360 | 7.5% |
 | Near East, Anatolia & Arabia | 1284 | 7.0% |
 | South Asia | 1256 | 6.9% |
-| Iran, Central Asia & the Steppe | 909 | 5.0% |
-| North America & the Arctic | 887 | 4.9% |
+| Iran, Central Asia & the Steppe | 910 | 5.0% |
+| North America & the Arctic | 889 | 4.9% |
 | Britain, Ireland & Scandinavia | 871 | 4.8% |
 | Southeast Asia | 562 | 3.1% |
 | Andes & Pacific South America | 499 | 2.7% |
 | Mexico & Central America | 455 | 2.5% |
 | Polynesia, Micronesia & Aotearoa | 291 | 1.6% |
-| Eastern Europe | 219 | 1.2% |
+| Eastern Europe | 220 | 1.2% |
 | Central Africa | 198 | 1.1% |
 | West Africa | 180 | 1.0% |
 | New Guinea & Melanesia | 112 | 0.6% |
@@ -58,13 +58,13 @@ Built 2026-11-30T14:27:36.070Z — **18221 objects**
 
 | | count | share |
 |---|---:|---:|
-| sculpture | 3739 | 20.5% |
+| sculpture | 3740 | 20.5% |
 | ceramic | 3429 | 18.8% |
-| metal | 3261 | 17.9% |
-| painting | 2930 | 16.1% |
-| textile | 2107 | 11.6% |
+| metal | 3262 | 17.9% |
+| painting | 2932 | 16.1% |
+| textile | 2109 | 11.6% |
 | paper | 1772 | 9.7% |
-| other | 983 | 5.4% |
+| other | 984 | 5.4% |
 
 ### By era
 
@@ -75,17 +75,17 @@ Built 2026-11-30T14:27:36.070Z — **18221 objects**
 | c. 1–500 CE | 850 | 4.7% |
 | d. 500–1000 | 1099 | 6.0% |
 | e. 1000–1500 | 2413 | 13.2% |
-| f. 1500–1800 | 5918 | 32.5% |
-| g. 1800–1950 | 5608 | 30.8% |
+| f. 1500–1800 | 5922 | 32.5% |
+| g. 1800–1950 | 5611 | 30.8% |
 
 ### Precision (radius km)
 
 | | count | share |
 |---|---:|---:|
-| ≤500 (region/country) | 7914 | 43.4% |
-| ≤60 (city/site) | 4427 | 24.3% |
-| >500 (large country/area) | 2955 | 16.2% |
-| ≤200 (district/people) | 2925 | 16.1% |
+| ≤500 (region/country) | 7916 | 43.4% |
+| ≤60 (city/site) | 4431 | 24.3% |
+| >500 (large country/area) | 2956 | 16.2% |
+| ≤200 (district/people) | 2925 | 16.0% |
 
 ### Top buckets
 
@@ -139,7 +139,7 @@ Built 2026-11-30T14:27:36.070Z — **18221 objects**
 - date too vague: 1407
 - date out of range: 595
 - duplicate title in bucket: 5128
-- bucket cap: 2848
+- bucket cap: 2850
 
 ### Most common unmatched place/culture strings (add to scripts/gazetteer.ts)
 
