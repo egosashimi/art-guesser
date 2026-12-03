@@ -1,50 +1,50 @@
 # Pool report
 
-Built 2026-12-02T03:12:12.684Z — **19812 objects**
+Built 2026-12-03T03:19:11.145Z — **20286 objects**
 
 ### By source
 
 | | count | share |
 |---|---:|---:|
-| met | 7453 | 37.6% |
-| vam | 4136 | 20.9% |
-| aic | 3848 | 19.4% |
-| cma | 2396 | 12.1% |
-| rijks | 1650 | 8.3% |
-| tepapa | 329 | 1.7% |
+| met | 7931 | 39.1% |
+| vam | 4134 | 20.4% |
+| aic | 3848 | 19.0% |
+| cma | 2395 | 11.8% |
+| rijks | 1649 | 8.1% |
+| tepapa | 329 | 1.6% |
 
 ### By balance group
 
 | | count | share |
 |---|---:|---:|
-| Europe | 8254 | 41.7% |
-| East Asia | 2909 | 14.7% |
-| Iran, Central & South Asia | 2321 | 11.7% |
-| Africa | 1887 | 9.5% |
-| Near East & Mediterranean Asia | 1372 | 6.9% |
-| North America | 1040 | 5.2% |
-| Latin America & Caribbean | 1020 | 5.1% |
-| Southeast Asia | 602 | 3.0% |
-| Oceania | 407 | 2.1% |
+| Europe | 8449 | 41.6% |
+| East Asia | 2937 | 14.5% |
+| Iran, Central & South Asia | 2415 | 11.9% |
+| Africa | 1956 | 9.6% |
+| Near East & Mediterranean Asia | 1430 | 7.0% |
+| North America | 1051 | 5.2% |
+| Latin America & Caribbean | 1026 | 5.1% |
+| Southeast Asia | 612 | 3.0% |
+| Oceania | 410 | 2.0% |
 
 ### By region
 
 | | count | share |
 |---|---:|---:|
-| Western & Central Europe | 4241 | 21.4% |
-| East Asia | 2909 | 14.7% |
-| Mediterranean Europe | 2706 | 13.7% |
-| North Africa & the Nile | 1412 | 7.1% |
-| Near East, Anatolia & Arabia | 1372 | 6.9% |
-| South Asia | 1347 | 6.8% |
-| Britain, Ireland & Scandinavia | 1057 | 5.3% |
-| North America & the Arctic | 1040 | 5.2% |
-| Iran, Central Asia & the Steppe | 974 | 4.9% |
-| Southeast Asia | 602 | 3.0% |
-| Andes & Pacific South America | 514 | 2.6% |
-| Mexico & Central America | 498 | 2.5% |
-| Polynesia, Micronesia & Aotearoa | 291 | 1.5% |
-| Eastern Europe | 250 | 1.3% |
+| Western & Central Europe | 4295 | 21.2% |
+| East Asia | 2937 | 14.5% |
+| Mediterranean Europe | 2834 | 14.0% |
+| North Africa & the Nile | 1481 | 7.3% |
+| Near East, Anatolia & Arabia | 1430 | 7.0% |
+| South Asia | 1382 | 6.8% |
+| Britain, Ireland & Scandinavia | 1069 | 5.3% |
+| North America & the Arctic | 1051 | 5.2% |
+| Iran, Central Asia & the Steppe | 1033 | 5.1% |
+| Southeast Asia | 612 | 3.0% |
+| Andes & Pacific South America | 518 | 2.6% |
+| Mexico & Central America | 500 | 2.5% |
+| Polynesia, Micronesia & Aotearoa | 294 | 1.4% |
+| Eastern Europe | 251 | 1.2% |
 | Central Africa | 198 | 1.0% |
 | West Africa | 184 | 0.9% |
 | New Guinea & Melanesia | 112 | 0.6% |
@@ -58,34 +58,34 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 
 | | count | share |
 |---|---:|---:|
-| sculpture | 3975 | 20.1% |
-| ceramic | 3701 | 18.7% |
-| metal | 3585 | 18.1% |
-| painting | 3119 | 15.7% |
-| textile | 2413 | 12.2% |
-| paper | 1959 | 9.9% |
-| other | 1060 | 5.4% |
+| sculpture | 4067 | 20.0% |
+| ceramic | 3815 | 18.8% |
+| metal | 3701 | 18.2% |
+| painting | 3195 | 15.7% |
+| textile | 2426 | 12.0% |
+| paper | 1986 | 9.8% |
+| other | 1096 | 5.4% |
 
 ### By era
 
 | | count | share |
 |---|---:|---:|
-| a. before 1000 BCE | 973 | 4.9% |
-| b. 1000–1 BCE | 1427 | 7.2% |
-| c. 1–500 CE | 911 | 4.6% |
-| d. 500–1000 | 1137 | 5.7% |
-| e. 1000–1500 | 2558 | 12.9% |
-| f. 1500–1800 | 6548 | 33.1% |
-| g. 1800–1950 | 6258 | 31.6% |
+| a. before 1000 BCE | 1048 | 5.2% |
+| b. 1000–1 BCE | 1535 | 7.6% |
+| c. 1–500 CE | 937 | 4.6% |
+| d. 500–1000 | 1163 | 5.7% |
+| e. 1000–1500 | 2624 | 12.9% |
+| f. 1500–1800 | 6667 | 32.9% |
+| g. 1800–1950 | 6312 | 31.1% |
 
 ### Precision (radius km)
 
 | | count | share |
 |---|---:|---:|
-| ≤500 (region/country) | 8721 | 44.0% |
-| ≤60 (city/site) | 4767 | 24.1% |
-| >500 (large country/area) | 3182 | 16.1% |
-| ≤200 (district/people) | 3142 | 15.9% |
+| ≤500 (region/country) | 8857 | 43.7% |
+| ≤60 (city/site) | 4949 | 24.4% |
+| >500 (large country/area) | 3255 | 16.0% |
+| ≤200 (district/people) | 3225 | 15.9% |
 
 ### Top buckets
 
@@ -99,6 +99,7 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 | delft|ceramic|5 | 60 | 0.3% |
 | japan|ceramic|5 | 60 | 0.3% |
 | china|ceramic|4 | 60 | 0.3% |
+| china|painting|4 | 60 | 0.3% |
 | german|metal|5 | 60 | 0.3% |
 | italy|paper|4 | 60 | 0.3% |
 | japan|paper|6 | 60 | 0.3% |
@@ -109,6 +110,7 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 | pakistan|sculpture|2 | 60 | 0.3% |
 | france|painting|6 | 60 | 0.3% |
 | united states|painting|6 | 60 | 0.3% |
+| japan|painting|5 | 60 | 0.3% |
 | china|sculpture|2 | 60 | 0.3% |
 | china|sculpture|3 | 60 | 0.3% |
 | china|ceramic|3 | 60 | 0.3% |
@@ -117,6 +119,7 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 | egypt|ceramic|0 | 60 | 0.3% |
 | egypt|sculpture|0 | 60 | 0.3% |
 | egypt|sculpture|1 | 60 | 0.3% |
+| egypt|ceramic|1 | 60 | 0.3% |
 | paris|painting|6 | 60 | 0.3% |
 | spain|paper|6 | 60 | 0.3% |
 | japan|paper|5 | 60 | 0.3% |
@@ -128,19 +131,16 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 | japan|ceramic|6 | 60 | 0.3% |
 | china|sculpture|5 | 60 | 0.3% |
 | china|paper|6 | 60 | 0.3% |
-| netherlands|paper|5 | 60 | 0.3% |
-| nepal|metal|6 | 60 | 0.3% |
-| japan|metal|5 | 60 | 0.3% |
 
 ### Rejected
 
-- excluded object type: 839
-- could not geocode: 2051
-- date too vague: 1567
-- date out of range: 655
+- excluded object type: 865
+- could not geocode: 2092
+- date too vague: 1591
+- date out of range: 656
 - photograph: 1
-- duplicate title in bucket: 6477
-- bucket cap: 3601
+- duplicate title in bucket: 6573
+- bucket cap: 3761
 
 ### Most common unmatched place/culture strings (add to scripts/gazetteer.ts)
 
@@ -149,7 +149,7 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 - `eastern mediterranean region` × 22
 - `mediterranean region` × 19
 - `master` × 18
-- `italic` × 16
+- `italic` × 17
 - `avar` × 13
 - `european` × 13
 - `corona` × 11
@@ -164,6 +164,7 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 - `leeuwarden` × 5
 - `celtic` × 4
 - `sandwich` × 4
+- `western islamic lands` × 3
 - `working` × 3
 - `western european` × 3
 - `africa` × 3
@@ -173,13 +174,13 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 - `ouderkerk aan de amstel` × 3
 - `wurzburg` × 3
 - `active late` × 2
-- `western islamic lands` × 2
 - `indus valley` × 2
 - `indus` × 2
 - `active second third of the` × 2
 - `islamic` × 2
 - `entered` × 2
 - `faliscan` × 2
+- `italic, villanovan` × 2
 - `greenwich` × 2
 - `southwest` × 2
 - `ancient mediterranean` × 2
@@ -222,7 +223,6 @@ Built 2026-12-02T03:12:12.684Z — **19812 objects**
 - `active before` × 1
 - `sri lanka. western regions` × 1
 - `yugoslavia` × 1
-- `italic, villanovan` × 1
 - `late villanovan` × 1
 - `praenestine` × 1
 - `villanovan` × 1
