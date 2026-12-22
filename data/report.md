@@ -1,6 +1,6 @@
 # Pool report
 
-Built 2026-12-21T11:14:51.461Z — **20735 objects**
+Built 2026-12-22T10:49:30.042Z — **20735 objects**
 
 ### By source
 
@@ -136,11 +136,11 @@ Built 2026-12-21T11:14:51.461Z — **20735 objects**
 
 - excluded object type: 883
 - could not geocode: 2131
-- date too vague: 1613
+- date too vague: 1614
 - date out of range: 661
 - photograph: 1
 - duplicate title in bucket: 6662
-- bucket cap: 3948
+- bucket cap: 3949
 
 ### Most common unmatched place/culture strings (add to scripts/gazetteer.ts)
 
