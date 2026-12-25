@@ -1,13 +1,13 @@
 # Pool report
 
-Built 2026-12-24T10:58:44.398Z — **20735 objects**
+Built 2026-12-25T11:11:38.132Z — **20814 objects**
 
 ### By source
 
 | | count | share |
 |---|---:|---:|
-| met | 8393 | 40.5% |
-| vam | 4130 | 19.9% |
+| met | 8472 | 40.7% |
+| vam | 4130 | 19.8% |
 | aic | 3844 | 18.5% |
 | cma | 2393 | 11.5% |
 | rijks | 1646 | 7.9% |
@@ -17,13 +17,13 @@ Built 2026-12-24T10:58:44.398Z — **20735 objects**
 
 | | count | share |
 |---|---:|---:|
-| Europe | 8691 | 41.9% |
-| East Asia | 2974 | 14.3% |
-| Iran, Central & South Asia | 2496 | 12.0% |
-| Africa | 1985 | 9.6% |
-| Near East & Mediterranean Asia | 1466 | 7.1% |
+| Europe | 8726 | 41.9% |
+| East Asia | 2978 | 14.3% |
+| Iran, Central & South Asia | 2523 | 12.1% |
+| Africa | 1990 | 9.6% |
+| Near East & Mediterranean Asia | 1474 | 7.1% |
 | North America | 1063 | 5.1% |
-| Latin America & Caribbean | 1030 | 5.0% |
+| Latin America & Caribbean | 1030 | 4.9% |
 | Southeast Asia | 620 | 3.0% |
 | Oceania | 410 | 2.0% |
 
@@ -31,13 +31,13 @@ Built 2026-12-24T10:58:44.398Z — **20735 objects**
 
 | | count | share |
 |---|---:|---:|
-| Western & Central Europe | 4363 | 21.0% |
-| Mediterranean Europe | 2990 | 14.4% |
-| East Asia | 2974 | 14.3% |
-| North Africa & the Nile | 1507 | 7.3% |
-| Near East, Anatolia & Arabia | 1466 | 7.1% |
-| South Asia | 1405 | 6.8% |
-| Iran, Central Asia & the Steppe | 1091 | 5.3% |
+| Western & Central Europe | 4367 | 21.0% |
+| Mediterranean Europe | 3021 | 14.5% |
+| East Asia | 2978 | 14.3% |
+| North Africa & the Nile | 1512 | 7.3% |
+| Near East, Anatolia & Arabia | 1474 | 7.1% |
+| South Asia | 1408 | 6.8% |
+| Iran, Central Asia & the Steppe | 1115 | 5.4% |
 | Britain, Ireland & Scandinavia | 1082 | 5.2% |
 | North America & the Arctic | 1063 | 5.1% |
 | Southeast Asia | 620 | 3.0% |
@@ -58,12 +58,12 @@ Built 2026-12-24T10:58:44.398Z — **20735 objects**
 
 | | count | share |
 |---|---:|---:|
-| sculpture | 4127 | 19.9% |
-| ceramic | 3918 | 18.9% |
-| metal | 3787 | 18.3% |
-| painting | 3293 | 15.9% |
-| textile | 2448 | 11.8% |
-| paper | 2044 | 9.9% |
+| sculpture | 4140 | 19.9% |
+| ceramic | 3947 | 19.0% |
+| metal | 3804 | 18.3% |
+| painting | 3294 | 15.8% |
+| textile | 2451 | 11.8% |
+| paper | 2060 | 9.9% |
 | other | 1118 | 5.4% |
 
 ### By era
@@ -71,21 +71,21 @@ Built 2026-12-24T10:58:44.398Z — **20735 objects**
 | | count | share |
 |---|---:|---:|
 | a. before 1000 BCE | 1074 | 5.2% |
-| b. 1000–1 BCE | 1611 | 7.8% |
-| c. 1–500 CE | 957 | 4.6% |
-| d. 500–1000 | 1188 | 5.7% |
-| e. 1000–1500 | 2712 | 13.1% |
-| f. 1500–1800 | 6820 | 32.9% |
-| g. 1800–1950 | 6373 | 30.7% |
+| b. 1000–1 BCE | 1629 | 7.8% |
+| c. 1–500 CE | 967 | 4.6% |
+| d. 500–1000 | 1197 | 5.8% |
+| e. 1000–1500 | 2728 | 13.1% |
+| f. 1500–1800 | 6841 | 32.9% |
+| g. 1800–1950 | 6378 | 30.6% |
 
 ### Precision (radius km)
 
 | | count | share |
 |---|---:|---:|
-| ≤500 (region/country) | 9007 | 43.4% |
-| ≤60 (city/site) | 5127 | 24.7% |
-| >500 (large country/area) | 3328 | 16.1% |
-| ≤200 (district/people) | 3273 | 15.8% |
+| ≤500 (region/country) | 9037 | 43.4% |
+| ≤60 (city/site) | 5151 | 24.7% |
+| >500 (large country/area) | 3336 | 16.0% |
+| ≤200 (district/people) | 3290 | 15.8% |
 
 ### Top buckets
 
@@ -134,13 +134,13 @@ Built 2026-12-24T10:58:44.398Z — **20735 objects**
 
 ### Rejected
 
-- excluded object type: 883
-- could not geocode: 2131
-- date too vague: 1614
+- excluded object type: 892
+- could not geocode: 2138
+- date too vague: 1617
 - date out of range: 661
 - photograph: 1
-- duplicate title in bucket: 6662
-- bucket cap: 3949
+- duplicate title in bucket: 6682
+- bucket cap: 3964
 
 ### Most common unmatched place/culture strings (add to scripts/gazetteer.ts)
 
@@ -168,6 +168,7 @@ Built 2026-12-24T10:58:44.398Z — **20735 objects**
 - `western islamic lands` × 3
 - `working` × 3
 - `western european` × 3
+- `italic, villanovan` × 3
 - `africa` × 3
 - `probably malacian or south sea islands` × 3
 - `noord-duitsland` × 3
@@ -181,7 +182,6 @@ Built 2026-12-24T10:58:44.398Z — **20735 objects**
 - `entered` × 2
 - `faliscan` × 2
 - `sri lanka. western regions` × 2
-- `italic, villanovan` × 2
 - `greenwich` × 2
 - `southwest` × 2
 - `ancient mediterranean` × 2
